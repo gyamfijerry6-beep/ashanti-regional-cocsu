@@ -167,7 +167,6 @@ startQuiz();render();
 if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
   window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
 }
-</script>
-<script src="./cocsu-quiz-bank-loader.js"></script>
+<script src="./cocsu-competition-mode.js"></script>
 </body>
 </html>
